@@ -1,13 +1,16 @@
 import { Link } from "expo-router";
-import { Text, View } from "react-native";
+import { View, Text } from "react-native";
+import { SafeAreaView as RNSafeAreaView } from "react-native-safe-area-context";
+import { styled } from "nativewind";
 
-export default function App() {
+
+const SafeAreaView = styled(RNSafeAreaView)
+const Homescreen = () => {
   return (
-    <View className="flex-1 items-center justify-center bg-yellow-100/60 gap-5">
-      <Text className="text-xl font-bold text-green-500">
-        Deamon
+    <SafeAreaView className="flex-1 items-center justify-center bg-yellow-100/60 gap-5">
+      <Text className="text-green-400 text-center font-bold text-xl">
+        Native Wind!
       </Text>
-
       <Link href="/(auth)/sign-up" className="mt-4 rounded bg-black p-4 text-white">Go to Sign Up</Link>
 
       <Link href="/(auth)/sign-in" className="mt-4 rounded bg-black p-4 text-white">Go to Sign In</Link>
@@ -22,6 +25,8 @@ export default function App() {
       }} className="mt-4 rounded bg-black p-4 text-white">
         Claude Max Subscriptions
       </Link>
-    </View>
+    </SafeAreaView>
   );
 }
+
+export default Homescreen
