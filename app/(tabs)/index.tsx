@@ -4,10 +4,11 @@ import { SafeAreaView as RNSafeAreaView } from "react-native-safe-area-context";
 import { styled } from "nativewind";
 
 
-const SafeAreaView = styled(RNSafeAreaView)
+const SafeAreaView = styled(RNSafeAreaView);
+
 const Homescreen = () => {
   return (
-    <SafeAreaView className="flex-1 items-center justify-center bg-yellow-100/60 gap-5">
+    <SafeAreaView className="flex-1 bg-background p-5">
       <Text className="text-green-400 text-center font-bold text-xl">
         Native Wind!
       </Text>
